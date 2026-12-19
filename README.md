@@ -1,1 +1,1 @@
-# BeyondSMP---Credits
+# BeyondSMP-Credits
