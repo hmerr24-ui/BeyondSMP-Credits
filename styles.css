@@ -14,3 +14,9 @@ h1,h2,h3,p{margin-top:0}h1,h2,h3{font-family:'Space Grotesk',sans-serif}h1{font-
 .thanks-section{padding:85px 0 100px}.thanks-section h2{font-size:clamp(42px,6vw,66px);margin-bottom:22px}.thanks-section>p:last-child{max-width:570px;color:var(--muted);font-size:15px}
 .site-footer{min-height:105px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:23px 0}.site-footer p{font-size:10px;color:#8f8586;margin:0}.footer-brand{font-size:12px}.footer-brand .brand-mark{width:27px;height:27px;font-size:16px}.footer-note{text-align:right}
 @media(max-width:680px){.site-header,main,.site-footer{width:min(100% - 36px,1120px)}.hero{padding:88px 0 76px}.hero-copy{font-size:15px}.section-heading{display:block}.section-intro{margin-top:15px}.team-grid{grid-template-columns:1fr}.team-card{min-height:190px}.mod-card{align-items:flex-start;flex-direction:column;gap:11px;padding:16px}.side-badge{max-width:100%;text-align:left}.thanks-section{padding:65px 0 75px}.site-footer{align-items:flex-start;flex-direction:column;gap:12px}.footer-note{text-align:left}}
+
+.mod-card-main{min-width:0;flex:1}
+.mod-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:9px}
+.mod-links a{display:inline-flex;align-items:center;padding:4px 9px;border:1px solid rgba(255,145,109,.25);border-radius:999px;color:#ffad8b;background:rgba(255,113,61,.07);font-size:10px;font-weight:600;text-decoration:none;transition:background .18s,border-color .18s}
+.mod-links a:hover{background:rgba(255,113,61,.16);border-color:rgba(255,145,109,.55)}
+.mod-links.pending{font-size:10px;color:#777071;font-style:italic}
