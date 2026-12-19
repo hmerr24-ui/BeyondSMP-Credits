@@ -20,3 +20,5 @@ h1,h2,h3,p{margin-top:0}h1,h2,h3{font-family:'Space Grotesk',sans-serif}h1{font-
 .mod-links a{display:inline-flex;align-items:center;padding:4px 9px;border:1px solid rgba(255,145,109,.25);border-radius:999px;color:#ffad8b;background:rgba(255,113,61,.07);font-size:10px;font-weight:600;text-decoration:none;transition:background .18s,border-color .18s}
 .mod-links a:hover{background:rgba(255,113,61,.16);border-color:rgba(255,145,109,.55)}
 .mod-links.pending{font-size:10px;color:#777071;font-style:italic}
+
+.link-pending{display:inline-flex;align-items:center;padding:4px 9px;border:1px dashed rgba(255,255,255,.16);border-radius:999px;color:#827a7b;font-size:10px;font-style:italic}
