@@ -28,3 +28,6 @@ h1,h2,h3,p{margin-top:0}h1,h2,h3{font-family:'Space Grotesk',sans-serif}h1{font-
 .core-card .core-creator{font-size:12px;color:#ffad8b;margin:0 0 8px}
 .core-card .mod-links{margin-top:auto;padding-top:6px}
 @media(max-width:900px){.core-grid{grid-template-columns:1fr}}
+
+.person-card .mc-head{width:64px;height:64px;border-radius:12px;image-rendering:pixelated;margin-bottom:16px;border:1px solid rgba(255,145,109,.3)}
+.person-card .person-handle{font-size:12px;color:#ffad8b;margin:0 0 10px}
